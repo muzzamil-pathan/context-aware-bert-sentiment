@@ -2,7 +2,7 @@
 Context-based aspect-level sentiment analysis with an improved BERT model.
 
 Companion code for:
-  Karim, Junejo, Pathan & Salam (2026), "Context-Based Aspect Level
+  Pathan, Karim, Junejo & Salam (2026), "Context-Based Aspect Level
   Sentiment Analysis for Cross Domain Using Improved BERT",
   Spectrum of Engineering Sciences, 4(2), 1451-1471.
   https://thesesjournal.com/index.php/1/article/view/3215

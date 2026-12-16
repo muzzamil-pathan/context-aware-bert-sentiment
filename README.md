@@ -2,7 +2,7 @@
 
 Companion code for the paper:
 
-> Karim, S., Junejo, M. A., **Pathan, M.**, & Salam, A. (2026). *Context-Based Aspect Level Sentiment Analysis for Cross Domain Using Improved BERT.* Spectrum of Engineering Sciences, 4(2), 1451–1471.
+> **Pathan, M.**, Karim, S., Junejo, M. A., & Salam, A. (2026). *Context-Based Aspect Level Sentiment Analysis for Cross Domain Using Improved BERT.* Spectrum of Engineering Sciences, 4(2), 1451–1471.
 > 📄 [Read the paper](https://thesesjournal.com/index.php/1/article/view/3215)
 
 ## Overview
