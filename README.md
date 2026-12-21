@@ -30,3 +30,18 @@ The script fine-tunes the model, evaluates it on the test set, and prints accura
 
 **Muzzamil Pathan** — PhD Candidate in Software Development, University of Fairfax
 🌐 [muzzamilpathan.com](https://muzzamilpathan.com) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=ctSanOMAAAAJ) · [ORCID](https://orcid.org/0009-0002-2578-6188)
+
+## Results
+
+Sentiment is aspect-level, not sentence-level: one review can praise battery life and criticise the screen at the same time, and a single sentence label hides that signal. Modelling sentiment per aspect, with context, the improved BERT model reported in the paper reached:
+
+| Dataset | Accuracy | F1 |
+| --- | --- | --- |
+| First dataset | 94% | 86% |
+| Second dataset | 92% | 80% |
+
+These results were obtained across domains, as reported in the paper.
+
+## How to Cite
+
+Muzzamil Pathan, Sajida Karim, Muhammad Azeem Junejo, and Abdul Salam. "Context-Based Aspect Level Sentiment Analysis for Cross Domain Using Improved BERT." *Spectrum of Engineering Sciences* 4(2), pp. 1451-1471, February 4, 2026. https://thesesjournal.com/index.php/1/article/view/3215
