@@ -45,3 +45,10 @@ These results were obtained across domains, as reported in the paper.
 ## How to Cite
 
 Muzzamil Pathan, Sajida Karim, Muhammad Azeem Junejo, and Abdul Salam. "Context-Based Aspect Level Sentiment Analysis for Cross Domain Using Improved BERT." *Spectrum of Engineering Sciences* 4(2), pp. 1451-1471, February 4, 2026. https://thesesjournal.com/index.php/1/article/view/3215
+
+
+## Limitations and domain-shift notes
+
+This work studies cross-domain aspect-level sentiment analysis, so performance should be read with domain shift in mind. Results differed across the two datasets reported in the paper: 94% accuracy / 86% F1 on one dataset and 92% accuracy / 80% F1 on the other. That gap is itself informative — it shows the headline number depends on the dataset and domain, and it should not be read as a guarantee for a new domain.
+
+This repository is a documentation companion to the published paper. It does not add new experiments, code, or results beyond what the paper reports; any future evaluation on additional domains would need to be reported separately, with its dataset and metrics stated.
